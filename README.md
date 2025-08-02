@@ -1,5 +1,3 @@
-# Ford-Car-Price-Prediction-using-Linear-Regressio
-
 # 🚗 Ford Car Price Prediction using Linear Regression
 
 This project uses machine learning techniques to predict the prices of used Ford cars based on features like year, mileage, fuel type, engine size, and more. It explores two different encoding strategies and evaluates the performance using R² and Adjusted R² scores.
